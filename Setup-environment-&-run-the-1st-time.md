@@ -21,6 +21,10 @@
             
             mvn clean install
 
+      - To skip automation tests: add `-DskipTests` param
+
+                mvn clean install -DskipTests
+
  + To run the application, execute the following command:
             
             mvn tomcat7:run
